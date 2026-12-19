@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797673579863,
+  "updated_at": 1797677064598,
   "packs": [
     {
       "pack_id": "zero_to_hero",
@@ -18,7 +18,7 @@
       "size_bytes": 13232458,
       "sha256": "c30ce6dd591e162242c23a8ac40a4307677200c8ae754fecc8a4b9e23f9e3ace",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/zero_to_hero_v2.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/zero_to_hero_v2.zpack"
       ]
     },
     {
@@ -37,7 +37,7 @@
       "size_bytes": 11556137,
       "sha256": "7d5d0881252d8455a1bc06c2c767f278461025f454a4c2734b4b74c4215cc40e",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/phonetics_v2.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/phonetics_v2.zpack"
       ]
     },
     {
@@ -56,9 +56,8 @@
       "size_bytes": 13628408,
       "sha256": "58a78096e6f9f6356205fa1d71ad8d55cf28de34635e9f86cf34124b7ba9667a",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/reading_v1.zpack"
-      ],
-      "updated_at": 1797667816490
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/reading_v1.zpack"
+      ]
     },
     {
       "pack_id": "grammar",
@@ -76,7 +75,64 @@
       "size_bytes": 2847922,
       "sha256": "cd4ee8c9fc8704bc7c65983780c36817bfee9935bd7a65080b5c2876f4bb0394",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/grammar_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/grammar_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "listening",
+      "version": 1,
+      "course_id": "listening",
+      "title_ar": "الاستماع",
+      "title_en": "Listening",
+      "description_ar": "كورس الاستماع مستوى 1: 16 حلقة (مقدمة + 15) بتمارين تمييز سمعي ومقاطع منطوقة وصور ذهنية، يعمل دون إنترنت",
+      "level": 1,
+      "cover_emoji": "🎧",
+      "lessons_count": 16,
+      "words_count": 360,
+      "audio_count": 787,
+      "mnemonic_count": 360,
+      "size_bytes": 12265042,
+      "sha256": "fdbde91e6c17e5fb45b2474ad133c1fbcee06671027e3cb4990364539108f635",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/listening_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "writing",
+      "version": 1,
+      "course_id": "writing",
+      "title_ar": "الكتابة",
+      "title_en": "Writing",
+      "description_ar": "كورس الكتابة مستوى 1: 12 درساً بمواضيع كاملة وعصف ذهني وجمل موجهة ومسودات نهائية وصور وأصوات، يعمل دون إنترنت",
+      "level": 1,
+      "cover_emoji": "✍️",
+      "lessons_count": 12,
+      "words_count": 296,
+      "audio_count": 704,
+      "mnemonic_count": 296,
+      "size_bytes": 10845067,
+      "sha256": "9e3b27bdba328b0854cd553ce167b65102d99e2133f9e0ddd0a51e23e06a2ba2",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/writing_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "conversation",
+      "version": 1,
+      "course_id": "conversation",
+      "title_ar": "المحادثة",
+      "title_en": "Conversation",
+      "description_ar": "",
+      "level": 1,
+      "cover_emoji": "💬",
+      "lessons_count": 9,
+      "words_count": 211,
+      "audio_count": 563,
+      "mnemonic_count": 211,
+      "size_bytes": 8573781,
+      "sha256": "af57bf270bb2813ad20c11b4ceb2a78bb5087485fd3e72f68aaf432f7fe5e7ac",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/conversation_v1.zpack"
       ]
     }
   ]
