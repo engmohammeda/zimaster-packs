@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "updated_at": 1797673579863,
+  "packs": [
+    {
+      "pack_id": "zero_to_hero",
+      "version": 2,
+      "course_id": "zero_to_hero",
+      "title_ar": "من الصفر",
+      "title_en": "Zero to Hero",
+      "description_ar": "كورس التأسيس من الصفر الكامل: 24 درساً، 457 كلمة بصور ذهنية مطابقة لجمل الأستاذ وأصوات، يعمل دون إنترنت",
+      "level": 1,
+      "cover_emoji": "🌱",
+      "lessons_count": 24,
+      "words_count": 457,
+      "audio_count": 925,
+      "mnemonic_count": 457,
+      "size_bytes": 13232458,
+      "sha256": "c30ce6dd591e162242c23a8ac40a4307677200c8ae754fecc8a4b9e23f9e3ace",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/zero_to_hero_v2.zpack"
+      ]
+    },
+    {
+      "pack_id": "phonetics",
+      "version": 2,
+      "course_id": "phonetics",
+      "title_ar": "الصوتيات",
+      "title_en": "Phonetics",
+      "description_ar": "كورس الصوتيات مستوى 1: 14 درساً مستكملة بالكلمات والأزواج الصغرى وجمل التدريب والصور والأصوات، يعمل دون إنترنت",
+      "level": 1,
+      "cover_emoji": "🔊",
+      "lessons_count": 14,
+      "words_count": 438,
+      "audio_count": 776,
+      "mnemonic_count": 420,
+      "size_bytes": 11556137,
+      "sha256": "7d5d0881252d8455a1bc06c2c767f278461025f454a4c2734b4b74c4215cc40e",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/phonetics_v2.zpack"
+      ]
+    },
+    {
+      "pack_id": "reading",
+      "version": 1,
+      "course_id": "reading",
+      "title_ar": "القراءة",
+      "title_en": "Reading",
+      "description_ar": "كورس قراءة القصص الإنجليزية القصيرة: 17 درساً بصور وأصوات القصص والمفردات، يعمل دون إنترنت",
+      "level": 1,
+      "cover_emoji": "📖",
+      "lessons_count": 17,
+      "words_count": 335,
+      "audio_count": 578,
+      "mnemonic_count": 499,
+      "size_bytes": 13628408,
+      "sha256": "58a78096e6f9f6356205fa1d71ad8d55cf28de34635e9f86cf34124b7ba9667a",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/reading_v1.zpack"
+      ],
+      "updated_at": 1797667816490
+    },
+    {
+      "pack_id": "grammar",
+      "version": 1,
+      "course_id": "grammar",
+      "title_ar": "القواعد",
+      "title_en": "Grammar",
+      "description_ar": "كورس القواعد مستوى 1: 17 درساً بأمثلة منطوقة وصور ذهنية، يعمل دون إنترنت",
+      "level": 1,
+      "cover_emoji": "🧩",
+      "lessons_count": 17,
+      "words_count": 54,
+      "audio_count": 240,
+      "mnemonic_count": 54,
+      "size_bytes": 2847922,
+      "sha256": "cd4ee8c9fc8704bc7c65983780c36817bfee9935bd7a65080b5c2876f4bb0394",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v1/grammar_v1.zpack"
+      ]
+    }
+  ]
+}
