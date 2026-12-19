@@ -126,11 +126,11 @@
       "level": 1,
       "cover_emoji": "💬",
       "lessons_count": 9,
-      "words_count": 211,
-      "audio_count": 563,
-      "mnemonic_count": 211,
-      "size_bytes": 8573781,
-      "sha256": "af57bf270bb2813ad20c11b4ceb2a78bb5087485fd3e72f68aaf432f7fe5e7ac",
+      "words_count": 215,
+      "audio_count": 560,
+      "mnemonic_count": 215,
+      "size_bytes": 8513896,
+      "sha256": "5cbfa3015886ec00f2efa420383d544ae3d963f3c296dd78e4044ab8f9fcb592",
       "download_urls": [
         "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v2/conversation_v1.zpack"
       ]
