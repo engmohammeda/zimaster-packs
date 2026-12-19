@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797682758318,
+  "updated_at": 1797703414241,
   "packs": [
     {
       "pack_id": "alphabet_foundation",
@@ -18,7 +18,7 @@
       "size_bytes": 2412885,
       "sha256": "6769740e0a9abbd859811c82bf437b7f27783c3e400be7904f62e86286ddba12",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/alphabet_foundation_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/alphabet_foundation_v1.zpack"
       ]
     },
     {
@@ -37,7 +37,7 @@
       "size_bytes": 13232458,
       "sha256": "c30ce6dd591e162242c23a8ac40a4307677200c8ae754fecc8a4b9e23f9e3ace",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/zero_to_hero_v2.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/zero_to_hero_v2.zpack"
       ]
     },
     {
@@ -56,7 +56,7 @@
       "size_bytes": 11556137,
       "sha256": "7d5d0881252d8455a1bc06c2c767f278461025f454a4c2734b4b74c4215cc40e",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/phonetics_v2.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/phonetics_v2.zpack"
       ]
     },
     {
@@ -75,7 +75,7 @@
       "size_bytes": 13628408,
       "sha256": "58a78096e6f9f6356205fa1d71ad8d55cf28de34635e9f86cf34124b7ba9667a",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/reading_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/reading_v1.zpack"
       ]
     },
     {
@@ -94,7 +94,7 @@
       "size_bytes": 2847922,
       "sha256": "cd4ee8c9fc8704bc7c65983780c36817bfee9935bd7a65080b5c2876f4bb0394",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/grammar_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/grammar_v1.zpack"
       ]
     },
     {
@@ -113,7 +113,7 @@
       "size_bytes": 12265042,
       "sha256": "fdbde91e6c17e5fb45b2474ad133c1fbcee06671027e3cb4990364539108f635",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/listening_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/listening_v1.zpack"
       ]
     },
     {
@@ -132,7 +132,7 @@
       "size_bytes": 10845067,
       "sha256": "9e3b27bdba328b0854cd553ce167b65102d99e2133f9e0ddd0a51e23e06a2ba2",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/writing_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/writing_v1.zpack"
       ]
     },
     {
@@ -151,7 +151,140 @@
       "size_bytes": 8513896,
       "sha256": "5cbfa3015886ec00f2efa420383d544ae3d963f3c296dd78e4044ab8f9fcb592",
       "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v3/conversation_v1.zpack"
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/conversation_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "zero_to_hero_level2",
+      "version": 1,
+      "course_id": "zero_to_hero",
+      "title_ar": "من الصفر — المستوى الثاني",
+      "title_en": "Zero to Hero — Level 2",
+      "description_ar": "كورس من الصفر مستوى 2: 11 درساً بصور ذهنية مطابقة لجمل الأستاذ وأصوات، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "🌱",
+      "lessons_count": 11,
+      "words_count": 356,
+      "audio_count": 736,
+      "mnemonic_count": 356,
+      "size_bytes": 10683624,
+      "sha256": "8f00df2c42a64f13c939af6c79317f89afd4b96ef9f90e7c7d98eaa89ecb3999",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/zero_to_hero_level2_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "reading_level2",
+      "version": 1,
+      "course_id": "reading",
+      "title_ar": "القراءة — المستوى الثاني",
+      "title_en": "Reading — Level 2",
+      "description_ar": "كورس القراءة مستوى 2: 12 درس قصص بصور وأصوات القصص والمفردات، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "📖",
+      "lessons_count": 12,
+      "words_count": 245,
+      "audio_count": 647,
+      "mnemonic_count": 245,
+      "size_bytes": 15345788,
+      "sha256": "c68a5e00cfce9d7ee21b1f6c0d4a9086812a34ab8e34e94bb03642699b458598",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/reading_level2_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "grammar_level2",
+      "version": 1,
+      "course_id": "grammar",
+      "title_ar": "القواعد — المستوى الثاني",
+      "title_en": "Grammar — Level 2",
+      "description_ar": "كورس القواعد مستوى 2: 7 دروس بأمثلة منطوقة وصور ذهنية، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "🧩",
+      "lessons_count": 7,
+      "words_count": 31,
+      "audio_count": 141,
+      "mnemonic_count": 31,
+      "size_bytes": 1875507,
+      "sha256": "0241f6da32ecf276a6b446c88eb2b97b1f1e3826ce2c3eb03907357befac0b33",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/grammar_level2_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "phonetics_level2",
+      "version": 1,
+      "course_id": "phonetics",
+      "title_ar": "الصوتيات — المستوى الثاني",
+      "title_en": "Phonetics Level 2",
+      "description_ar": "كورس الصوتيات مستوى 2: 5 دروس بأزواج صغرى وجمل تدريب وأسئلة سمعية، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "🔊",
+      "lessons_count": 5,
+      "words_count": 8,
+      "audio_count": 100,
+      "mnemonic_count": 8,
+      "size_bytes": 868168,
+      "sha256": "2a215437f9c68a4454f31e71faae6d362c016652250d794734e692fb770a5c78",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/phonetics_level2_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "listening_level2",
+      "version": 1,
+      "course_id": "listening",
+      "title_ar": "الاستماع — المستوى الثاني",
+      "title_en": "Listening — Level 2",
+      "description_ar": "كورس الاستماع مستوى 2: 5 حلقات لهجات وتمييز سمعي بصور وأصوات، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "🎧",
+      "lessons_count": 5,
+      "words_count": 217,
+      "audio_count": 485,
+      "mnemonic_count": 217,
+      "size_bytes": 8009467,
+      "sha256": "9f283a7bd14a890387d9242fff785bcc3fad3fc236db3cbc85b87ea777f8ffe1",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/listening_level2_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "expressions_level2",
+      "version": 1,
+      "course_id": "expressions",
+      "title_ar": "الجمل والمصطلحات — المستوى الثاني",
+      "title_en": "Expressions — Level 2",
+      "description_ar": "كورس الجمل والمصطلحات مستوى 2: 9 دروس مصطلحات بصور وأصوات، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "🗣️",
+      "lessons_count": 9,
+      "words_count": 128,
+      "audio_count": 326,
+      "mnemonic_count": 128,
+      "size_bytes": 5940157,
+      "sha256": "0cdf6eab959e1515e8b0dc4dc6ab692647142cbf4480d12e041c8401cf5de18a",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/expressions_level2_v1.zpack"
+      ]
+    },
+    {
+      "pack_id": "conversation_level2",
+      "version": 1,
+      "course_id": "conversation",
+      "title_ar": "المحادثة — المستوى الثاني",
+      "title_en": "Conversation — Level 2",
+      "description_ar": "كورس المحادثة مستوى 2: 9 دروس حوارات يومية بصور وأصوات، يعمل دون إنترنت",
+      "level": 2,
+      "cover_emoji": "💬",
+      "lessons_count": 9,
+      "words_count": 255,
+      "audio_count": 643,
+      "mnemonic_count": 255,
+      "size_bytes": 9443059,
+      "sha256": "3c939536171cd2ac3d5d8161a130321c6867eb77bafbd1885657579ba7866942",
+      "download_urls": [
+        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/conversation_level2_v1.zpack"
       ]
     }
   ]
