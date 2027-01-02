@@ -1,291 +1,557 @@
 {
-  "schema_version": 1,
-  "updated_at": 1797703414241,
-  "packs": [
-    {
-      "pack_id": "alphabet_foundation",
-      "version": 1,
-      "course_id": "alphabet_foundation",
-      "title_ar": "التأسيس: الحروف والأرقام",
-      "title_en": "Foundation: Letters and Numbers",
-      "description_ar": "وحدة تأسيسية اختيارية: الحروف والأرقام من الصفر في 10 دروس، أولها درس تحفيز، بصور وأصوات",
-      "level": 1,
-      "cover_emoji": "🔤",
-      "lessons_count": 10,
-      "words_count": 62,
-      "audio_count": 191,
-      "mnemonic_count": 62,
-      "size_bytes": 2412885,
-      "sha256": "6769740e0a9abbd859811c82bf437b7f27783c3e400be7904f62e86286ddba12",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/alphabet_foundation_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "zero_to_hero",
-      "version": 2,
-      "course_id": "zero_to_hero",
-      "title_ar": "من الصفر",
-      "title_en": "Zero to Hero",
-      "description_ar": "كورس التأسيس من الصفر الكامل: 24 درساً، 457 كلمة بصور ذهنية مطابقة لجمل الأستاذ وأصوات، يعمل دون إنترنت",
-      "level": 1,
-      "cover_emoji": "🌱",
-      "lessons_count": 24,
-      "words_count": 457,
-      "audio_count": 925,
-      "mnemonic_count": 457,
-      "size_bytes": 13232458,
-      "sha256": "c30ce6dd591e162242c23a8ac40a4307677200c8ae754fecc8a4b9e23f9e3ace",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/zero_to_hero_v2.zpack"
-      ]
-    },
-    {
-      "pack_id": "phonetics",
-      "version": 2,
-      "course_id": "phonetics",
-      "title_ar": "الصوتيات",
-      "title_en": "Phonetics",
-      "description_ar": "كورس الصوتيات مستوى 1: 14 درساً مستكملة بالكلمات والأزواج الصغرى وجمل التدريب والصور والأصوات، يعمل دون إنترنت",
-      "level": 1,
-      "cover_emoji": "🔊",
-      "lessons_count": 14,
-      "words_count": 438,
-      "audio_count": 776,
-      "mnemonic_count": 420,
-      "size_bytes": 11556137,
-      "sha256": "7d5d0881252d8455a1bc06c2c767f278461025f454a4c2734b4b74c4215cc40e",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/phonetics_v2.zpack"
-      ]
-    },
-    {
-      "pack_id": "reading",
-      "version": 1,
-      "course_id": "reading",
-      "title_ar": "القراءة",
-      "title_en": "Reading",
-      "description_ar": "كورس قراءة القصص الإنجليزية القصيرة: 17 درساً بصور وأصوات القصص والمفردات، يعمل دون إنترنت",
-      "level": 1,
-      "cover_emoji": "📖",
-      "lessons_count": 17,
-      "words_count": 335,
-      "audio_count": 578,
-      "mnemonic_count": 499,
-      "size_bytes": 13628408,
-      "sha256": "58a78096e6f9f6356205fa1d71ad8d55cf28de34635e9f86cf34124b7ba9667a",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/reading_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "grammar",
-      "version": 1,
-      "course_id": "grammar",
-      "title_ar": "القواعد",
-      "title_en": "Grammar",
-      "description_ar": "كورس القواعد مستوى 1: 17 درساً بأمثلة منطوقة وصور ذهنية، يعمل دون إنترنت",
-      "level": 1,
-      "cover_emoji": "🧩",
-      "lessons_count": 17,
-      "words_count": 54,
-      "audio_count": 240,
-      "mnemonic_count": 54,
-      "size_bytes": 2847922,
-      "sha256": "cd4ee8c9fc8704bc7c65983780c36817bfee9935bd7a65080b5c2876f4bb0394",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/grammar_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "listening",
-      "version": 1,
-      "course_id": "listening",
-      "title_ar": "الاستماع",
-      "title_en": "Listening",
-      "description_ar": "كورس الاستماع مستوى 1: 16 حلقة (مقدمة + 15) بتمارين تمييز سمعي ومقاطع منطوقة وصور ذهنية، يعمل دون إنترنت",
-      "level": 1,
-      "cover_emoji": "🎧",
-      "lessons_count": 16,
-      "words_count": 360,
-      "audio_count": 787,
-      "mnemonic_count": 360,
-      "size_bytes": 12265042,
-      "sha256": "fdbde91e6c17e5fb45b2474ad133c1fbcee06671027e3cb4990364539108f635",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/listening_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "writing",
-      "version": 1,
-      "course_id": "writing",
-      "title_ar": "الكتابة",
-      "title_en": "Writing",
-      "description_ar": "كورس الكتابة مستوى 1: 12 درساً بمواضيع كاملة وعصف ذهني وجمل موجهة ومسودات نهائية وصور وأصوات، يعمل دون إنترنت",
-      "level": 1,
-      "cover_emoji": "✍️",
-      "lessons_count": 12,
-      "words_count": 296,
-      "audio_count": 704,
-      "mnemonic_count": 296,
-      "size_bytes": 10845067,
-      "sha256": "9e3b27bdba328b0854cd553ce167b65102d99e2133f9e0ddd0a51e23e06a2ba2",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/writing_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "conversation",
-      "version": 1,
-      "course_id": "conversation",
-      "title_ar": "المحادثة",
-      "title_en": "Conversation",
-      "description_ar": "",
-      "level": 1,
-      "cover_emoji": "💬",
-      "lessons_count": 9,
-      "words_count": 215,
-      "audio_count": 560,
-      "mnemonic_count": 215,
-      "size_bytes": 8513896,
-      "sha256": "5cbfa3015886ec00f2efa420383d544ae3d963f3c296dd78e4044ab8f9fcb592",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/conversation_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "zero_to_hero_level2",
-      "version": 1,
-      "course_id": "zero_to_hero",
-      "title_ar": "من الصفر — المستوى الثاني",
-      "title_en": "Zero to Hero — Level 2",
-      "description_ar": "كورس من الصفر مستوى 2: 11 درساً بصور ذهنية مطابقة لجمل الأستاذ وأصوات، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "🌱",
-      "lessons_count": 11,
-      "words_count": 356,
-      "audio_count": 736,
-      "mnemonic_count": 356,
-      "size_bytes": 10683624,
-      "sha256": "8f00df2c42a64f13c939af6c79317f89afd4b96ef9f90e7c7d98eaa89ecb3999",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/zero_to_hero_level2_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "reading_level2",
-      "version": 1,
-      "course_id": "reading",
-      "title_ar": "القراءة — المستوى الثاني",
-      "title_en": "Reading — Level 2",
-      "description_ar": "كورس القراءة مستوى 2: 12 درس قصص بصور وأصوات القصص والمفردات، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "📖",
-      "lessons_count": 12,
-      "words_count": 245,
-      "audio_count": 647,
-      "mnemonic_count": 245,
-      "size_bytes": 15345788,
-      "sha256": "c68a5e00cfce9d7ee21b1f6c0d4a9086812a34ab8e34e94bb03642699b458598",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/reading_level2_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "grammar_level2",
-      "version": 1,
-      "course_id": "grammar",
-      "title_ar": "القواعد — المستوى الثاني",
-      "title_en": "Grammar — Level 2",
-      "description_ar": "كورس القواعد مستوى 2: 7 دروس بأمثلة منطوقة وصور ذهنية، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "🧩",
-      "lessons_count": 7,
-      "words_count": 31,
-      "audio_count": 141,
-      "mnemonic_count": 31,
-      "size_bytes": 1875507,
-      "sha256": "0241f6da32ecf276a6b446c88eb2b97b1f1e3826ce2c3eb03907357befac0b33",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/grammar_level2_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "phonetics_level2",
-      "version": 1,
-      "course_id": "phonetics",
-      "title_ar": "الصوتيات — المستوى الثاني",
-      "title_en": "Phonetics Level 2",
-      "description_ar": "كورس الصوتيات مستوى 2: 5 دروس بأزواج صغرى وجمل تدريب وأسئلة سمعية، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "🔊",
-      "lessons_count": 5,
-      "words_count": 8,
-      "audio_count": 100,
-      "mnemonic_count": 8,
-      "size_bytes": 868168,
-      "sha256": "2a215437f9c68a4454f31e71faae6d362c016652250d794734e692fb770a5c78",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/phonetics_level2_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "listening_level2",
-      "version": 1,
-      "course_id": "listening",
-      "title_ar": "الاستماع — المستوى الثاني",
-      "title_en": "Listening — Level 2",
-      "description_ar": "كورس الاستماع مستوى 2: 5 حلقات لهجات وتمييز سمعي بصور وأصوات، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "🎧",
-      "lessons_count": 5,
-      "words_count": 217,
-      "audio_count": 485,
-      "mnemonic_count": 217,
-      "size_bytes": 8009467,
-      "sha256": "9f283a7bd14a890387d9242fff785bcc3fad3fc236db3cbc85b87ea777f8ffe1",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/listening_level2_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "expressions_level2",
-      "version": 1,
-      "course_id": "expressions",
-      "title_ar": "الجمل والمصطلحات — المستوى الثاني",
-      "title_en": "Expressions — Level 2",
-      "description_ar": "كورس الجمل والمصطلحات مستوى 2: 9 دروس مصطلحات بصور وأصوات، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "🗣️",
-      "lessons_count": 9,
-      "words_count": 128,
-      "audio_count": 326,
-      "mnemonic_count": 128,
-      "size_bytes": 5940157,
-      "sha256": "0cdf6eab959e1515e8b0dc4dc6ab692647142cbf4480d12e041c8401cf5de18a",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/expressions_level2_v1.zpack"
-      ]
-    },
-    {
-      "pack_id": "conversation_level2",
-      "version": 1,
-      "course_id": "conversation",
-      "title_ar": "المحادثة — المستوى الثاني",
-      "title_en": "Conversation — Level 2",
-      "description_ar": "كورس المحادثة مستوى 2: 9 دروس حوارات يومية بصور وأصوات، يعمل دون إنترنت",
-      "level": 2,
-      "cover_emoji": "💬",
-      "lessons_count": 9,
-      "words_count": 255,
-      "audio_count": 643,
-      "mnemonic_count": 255,
-      "size_bytes": 9443059,
-      "sha256": "3c939536171cd2ac3d5d8161a130321c6867eb77bafbd1885657579ba7866942",
-      "download_urls": [
-        "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v4/conversation_level2_v1.zpack"
-      ]
-    }
-  ]
+ "schema_version": 1,
+ "updated_at": "2027-01-02",
+ "packs": [
+  {
+   "pack_id": "alphabet_foundation",
+   "version": 1,
+   "course_id": "alphabet_foundation",
+   "title_ar": "التأسيس: الحروف والأرقام",
+   "title_en": "Foundation: Letters and Numbers",
+   "description_ar": "وحدة تأسيسية اختيارية: الحروف والأرقام من الصفر في 10 دروس، أولها درس تحفيز، بصور وأصوات",
+   "level": 1,
+   "cover_emoji": "🔤",
+   "lessons_count": 10,
+   "words_count": 62,
+   "audio_count": 191,
+   "mnemonic_count": 62,
+   "size_bytes": 2412885,
+   "sha256": "6769740e0a9abbd859811c82bf437b7f27783c3e400be7904f62e86286ddba12",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/alphabet_foundation_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "zero_to_hero",
+   "version": 3,
+   "course_id": "zero_to_hero",
+   "title_ar": "من الصفر",
+   "title_en": "Zero to Hero",
+   "description_ar": "كورس التأسيس من الصفر الكامل: 24 درساً، 457 كلمة بصور ذهنية مطابقة لجمل الأستاذ وأصوات، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "🌱",
+   "lessons_count": 24,
+   "words_count": 457,
+   "audio_count": 925,
+   "mnemonic_count": 457,
+   "size_bytes": 12832372,
+   "sha256": "ddc64641c09b77fca2f4294d967b76ce6902342d5f36a6263bb3f465b5ca31e9",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/zero_to_hero_v3.zpack"
+   ]
+  },
+  {
+   "pack_id": "phonetics",
+   "version": 2,
+   "course_id": "phonetics",
+   "title_ar": "الصوتيات",
+   "title_en": "Phonetics",
+   "description_ar": "كورس الصوتيات مستوى 1: 14 درساً مستكملة بالكلمات والأزواج الصغرى وجمل التدريب والصور والأصوات، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "🔊",
+   "lessons_count": 14,
+   "words_count": 438,
+   "audio_count": 776,
+   "mnemonic_count": 420,
+   "size_bytes": 11556137,
+   "sha256": "7d5d0881252d8455a1bc06c2c767f278461025f454a4c2734b4b74c4215cc40e",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/phonetics_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "reading",
+   "version": 2,
+   "course_id": "reading",
+   "title_ar": "القراءة",
+   "title_en": "Reading",
+   "description_ar": "كورس قراءة القصص الإنجليزية القصيرة: 17 درساً بصور وأصوات القصص والمفردات، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "📖",
+   "lessons_count": 17,
+   "words_count": 335,
+   "audio_count": 578,
+   "mnemonic_count": 499,
+   "size_bytes": 13628693,
+   "sha256": "1268122d980eb4ad5fa0da2aaebb98e94477ca535cde183574d4063c0f07fbb1",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/reading_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "grammar",
+   "version": 2,
+   "course_id": "grammar",
+   "title_ar": "القواعد",
+   "title_en": "Grammar",
+   "description_ar": "كورس القواعد مستوى 1: 17 درساً بأمثلة منطوقة وصور ذهنية، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "🧩",
+   "lessons_count": 17,
+   "words_count": 54,
+   "audio_count": 240,
+   "mnemonic_count": 54,
+   "size_bytes": 2745240,
+   "sha256": "8451d4d151b01e826531d32f6eba92af88cce0543e3a97707607f1397a7f08bd",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/grammar_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "listening",
+   "version": 1,
+   "course_id": "listening",
+   "title_ar": "الاستماع",
+   "title_en": "Listening",
+   "description_ar": "كورس الاستماع مستوى 1: 16 حلقة (مقدمة + 15) بتمارين تمييز سمعي ومقاطع منطوقة وصور ذهنية، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "🎧",
+   "lessons_count": 16,
+   "words_count": 360,
+   "audio_count": 787,
+   "mnemonic_count": 360,
+   "size_bytes": 12265042,
+   "sha256": "fdbde91e6c17e5fb45b2474ad133c1fbcee06671027e3cb4990364539108f635",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/listening_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "writing",
+   "version": 2,
+   "course_id": "writing",
+   "title_ar": "الكتابة",
+   "title_en": "Writing",
+   "description_ar": "كورس الكتابة مستوى 1: 12 درساً بمواضيع كاملة وعصف ذهني وجمل موجهة ومسودات نهائية وصور وأصوات، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "✍️",
+   "lessons_count": 12,
+   "words_count": 296,
+   "audio_count": 704,
+   "mnemonic_count": 296,
+   "size_bytes": 10537486,
+   "sha256": "ed2de402efb4f28a819a38f409e63e574cb5d4c1d3831de9594ff94875181006",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/writing_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "conversation",
+   "version": 2,
+   "course_id": "conversation",
+   "title_ar": "المحادثة",
+   "title_en": "Conversation",
+   "description_ar": "كورس المحادثة مستوى 1: 9 دروس حوارات سفر يومية من المطار إلى المتحف، بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 1,
+   "cover_emoji": "💬",
+   "lessons_count": 9,
+   "words_count": 215,
+   "audio_count": 560,
+   "mnemonic_count": 215,
+   "size_bytes": 8269434,
+   "sha256": "66cec5803b727966b2bc8dc5dbc1e0d5bb8b9f50979614bef62868da6a27285a",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/conversation_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "zero_to_hero_level2",
+   "version": 2,
+   "course_id": "zero_to_hero",
+   "title_ar": "من الصفر — المستوى الثاني",
+   "title_en": "Zero to Hero — Level 2",
+   "description_ar": "كورس من الصفر مستوى 2: 11 درساً بصور ذهنية مطابقة لجمل الأستاذ وأصوات، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "🌱",
+   "lessons_count": 11,
+   "words_count": 356,
+   "audio_count": 736,
+   "mnemonic_count": 356,
+   "size_bytes": 10362233,
+   "sha256": "36997f849afb569b4413959a5cc802ad0272a275b938b70b7000b5f0c1ba77be",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/zero_to_hero_level2_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "reading_level2",
+   "version": 2,
+   "course_id": "reading",
+   "title_ar": "القراءة — المستوى الثاني",
+   "title_en": "Reading — Level 2",
+   "description_ar": "كورس القراءة مستوى 2: 12 درس قصص بصور وأصوات القصص والمفردات، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "📖",
+   "lessons_count": 12,
+   "words_count": 245,
+   "audio_count": 647,
+   "mnemonic_count": 245,
+   "size_bytes": 15347006,
+   "sha256": "a622df67f663f58eab089457bc70765534e61ba549cbc8848a8c8f3841e967b7",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/reading_level2_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "grammar_level2",
+   "version": 1,
+   "course_id": "grammar",
+   "title_ar": "القواعد — المستوى الثاني",
+   "title_en": "Grammar — Level 2",
+   "description_ar": "كورس القواعد مستوى 2: 7 دروس بأمثلة منطوقة وصور ذهنية، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "🧩",
+   "lessons_count": 7,
+   "words_count": 31,
+   "audio_count": 141,
+   "mnemonic_count": 31,
+   "size_bytes": 1875507,
+   "sha256": "0241f6da32ecf276a6b446c88eb2b97b1f1e3826ce2c3eb03907357befac0b33",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/grammar_level2_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "phonetics_level2",
+   "version": 1,
+   "course_id": "phonetics",
+   "title_ar": "الصوتيات — المستوى الثاني",
+   "title_en": "Phonetics Level 2",
+   "description_ar": "كورس الصوتيات مستوى 2: 5 دروس بأزواج صغرى وجمل تدريب وأسئلة سمعية، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "🔊",
+   "lessons_count": 5,
+   "words_count": 8,
+   "audio_count": 100,
+   "mnemonic_count": 8,
+   "size_bytes": 868168,
+   "sha256": "2a215437f9c68a4454f31e71faae6d362c016652250d794734e692fb770a5c78",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/phonetics_level2_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "listening_level2",
+   "version": 1,
+   "course_id": "listening",
+   "title_ar": "الاستماع — المستوى الثاني",
+   "title_en": "Listening — Level 2",
+   "description_ar": "كورس الاستماع مستوى 2: 5 حلقات لهجات وتمييز سمعي بصور وأصوات، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "🎧",
+   "lessons_count": 5,
+   "words_count": 217,
+   "audio_count": 485,
+   "mnemonic_count": 217,
+   "size_bytes": 8009467,
+   "sha256": "9f283a7bd14a890387d9242fff785bcc3fad3fc236db3cbc85b87ea777f8ffe1",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/listening_level2_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "expressions_level2",
+   "version": 2,
+   "course_id": "expressions",
+   "title_ar": "الجمل والمصطلحات — المستوى الثاني",
+   "title_en": "Expressions — Level 2",
+   "description_ar": "كورس الجمل والمصطلحات مستوى 2: 9 دروس مصطلحات بصور وأصوات، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "🗣️",
+   "lessons_count": 9,
+   "words_count": 128,
+   "audio_count": 326,
+   "mnemonic_count": 128,
+   "size_bytes": 5796763,
+   "sha256": "a5e57855da0e895432116f37d5879a74233262c7ed4a4da6d5c4dcaf3db6ebd5",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/expressions_level2_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "conversation_level2",
+   "version": 2,
+   "course_id": "conversation",
+   "title_ar": "المحادثة — المستوى الثاني",
+   "title_en": "Conversation — Level 2",
+   "description_ar": "كورس المحادثة مستوى 2: 9 دروس حوارات يومية بصور وأصوات، يعمل دون إنترنت",
+   "level": 2,
+   "cover_emoji": "💬",
+   "lessons_count": 9,
+   "words_count": 255,
+   "audio_count": 643,
+   "mnemonic_count": 255,
+   "size_bytes": 9162075,
+   "sha256": "53370171bfb187e4dde52b4f1fe220889cab64a2de61a8d349eb7b62cc8e8a94",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/conversation_level2_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "advanced_grammar",
+   "version": 1,
+   "course_id": "advanced_grammar",
+   "title_ar": "القواعد المتقدمة",
+   "title_en": "Advanced Grammar",
+   "description_ar": "كورس القواعد المتقدمة مستوى 3: 7 دروس شرح إنجليزي بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "🧩",
+   "lessons_count": 7,
+   "words_count": 141,
+   "audio_count": 335,
+   "mnemonic_count": 141,
+   "size_bytes": 5798453,
+   "sha256": "eb15cc79468e4f37b8a8025e7d09e22883a7bbd83655fc91ef66c0fa5d96e158",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/advanced_grammar_level3_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "i_know",
+   "version": 2,
+   "course_id": "i_know",
+   "title_ar": "I Know",
+   "title_en": "I Know",
+   "description_ar": "سلسلة I Know مستوى 3: درسان معلومات وقراءة بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "💡",
+   "lessons_count": 2,
+   "words_count": 69,
+   "audio_count": 157,
+   "mnemonic_count": 69,
+   "size_bytes": 3984835,
+   "sha256": "21f7d4f08ea0546bea19667817aeec4aabd83ff7b499223e0de302ef350bd5a1",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/i_know_level3_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "ielts",
+   "version": 2,
+   "course_id": "ielts",
+   "title_ar": "IELTS",
+   "title_en": "IELTS",
+   "description_ar": "كورس آيلتس التأهيلي IELTS مستوى 3: 29 درساً بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "🎯",
+   "lessons_count": 29,
+   "words_count": 308,
+   "audio_count": 716,
+   "mnemonic_count": 308,
+   "size_bytes": 13317029,
+   "sha256": "c389ce37e2e12f1ec49ffacf8844850e55f2f8e8ed74912087e0fd160fca2fc6",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/ielts_level3_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "english_bits",
+   "version": 1,
+   "course_id": "english_bits",
+   "title_ar": "English Bits",
+   "title_en": "English Bits",
+   "description_ar": "سلسلة English Bits مستوى 3: 30 درساً فروق ومصطلحات وعامية بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "✨",
+   "lessons_count": 30,
+   "words_count": 304,
+   "audio_count": 610,
+   "mnemonic_count": 304,
+   "size_bytes": 10058592,
+   "sha256": "a23e27c06c6c69c23801856448bcb360d180cb95b60260a324d2af47cb9eab3e",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/english_bits_level3_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "coffee_break",
+   "version": 1,
+   "course_id": "coffee_break",
+   "title_ar": "Coffee Break",
+   "title_en": "Coffee Break",
+   "description_ar": "كورس العامية الأمريكية Coffee Break مستوى 3: 7 دروس بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "☕",
+   "lessons_count": 7,
+   "words_count": 206,
+   "audio_count": 552,
+   "mnemonic_count": 206,
+   "size_bytes": 10042034,
+   "sha256": "972396898127250e1b373a3d64c5a5c83ed2d429e65c5dd26801f61da1f7dade",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/coffee_break_level3_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "tell_me_a_story",
+   "version": 2,
+   "course_id": "tell_me_a_story",
+   "title_ar": "Tell Me a Story",
+   "title_en": "Tell Me a Story",
+   "description_ar": "كورس القصص Tell Me a Story مستوى 3: 8 دروس قصص بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "📖",
+   "lessons_count": 8,
+   "words_count": 304,
+   "audio_count": 662,
+   "mnemonic_count": 304,
+   "size_bytes": 14254714,
+   "sha256": "34c9267f5649235665b9bd793f28850a186fb58b9e54e58332a5db20cf28940d",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/tell_me_a_story_level3_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "idioms_podium",
+   "version": 1,
+   "course_id": "idioms_podium",
+   "title_ar": "Idioms Podium",
+   "title_en": "Idioms Podium",
+   "description_ar": "كورس المصطلحات Idioms Podium مستوى 3: 22 درساً بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "🏆",
+   "lessons_count": 22,
+   "words_count": 119,
+   "audio_count": 269,
+   "mnemonic_count": 119,
+   "size_bytes": 5878980,
+   "sha256": "846f4ef111598efe23a9e27ccae5644689eed3e1456764789961d1b3338c892b",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/idioms_podium_level3_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "book_worm",
+   "version": 1,
+   "course_id": "book_worm",
+   "title_ar": "Book Worm",
+   "title_en": "Bookworm",
+   "description_ar": "كورس دودة الكتب Bookworm مستوى 3: 5 دروس قراءة كتب بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "🐛",
+   "lessons_count": 5,
+   "words_count": 149,
+   "audio_count": 420,
+   "mnemonic_count": 149,
+   "size_bytes": 15567755,
+   "sha256": "37a1ca0a9b5f874cb0ea7a4b15256be68668c0d4ffa3c0496792eac6375c5daf",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/book_worm_level3_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "reading_level4",
+   "version": 1,
+   "course_id": "reading_level4",
+   "title_ar": "القراءة المستوى الرابع",
+   "title_en": "Reading Level 4",
+   "description_ar": "كورس القراءة والمفردات المتقدمة مستوى 4: 4 دروس بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 4,
+   "cover_emoji": "📚",
+   "lessons_count": 4,
+   "words_count": 82,
+   "audio_count": 164,
+   "mnemonic_count": 82,
+   "size_bytes": 3739919,
+   "sha256": "313ea4dc2cea08f80b80de329a44759775338c716b7a3110fb95b4009f8fa99f",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/reading_level4_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "law_saltak",
+   "version": 2,
+   "course_id": "law_saltak",
+   "title_ar": "لو سألتك",
+   "title_en": "Law Saltak",
+   "description_ar": "كورس لو سألتك مستوى 3: 10 دروس سؤال وجواب بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 3,
+   "cover_emoji": "📗",
+   "lessons_count": 10,
+   "words_count": 105,
+   "audio_count": 214,
+   "mnemonic_count": 105,
+   "size_bytes": 3753733,
+   "sha256": "2dced158ab0be3b52ee2213003c6849fda40d4c6a9477c70c7edef4779678a51",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/law_saltak_level3_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "slango",
+   "version": 1,
+   "course_id": "slango",
+   "title_ar": "Slango",
+   "title_en": "Slango",
+   "description_ar": "كورس Slango مستوى 4: 20 درساً في العامية الأمريكية بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 4,
+   "cover_emoji": "📓",
+   "lessons_count": 20,
+   "words_count": 207,
+   "audio_count": 622,
+   "mnemonic_count": 207,
+   "size_bytes": 12446730,
+   "sha256": "d90c7b329bc6af24863386369b673abb21b06525b19578143c8b54098d2d9c1d",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/slango_level4_v1.zpack"
+   ]
+  },
+  {
+   "pack_id": "accent",
+   "version": 2,
+   "course_id": "accent",
+   "title_ar": "اللهجة الأمريكية والبريطانية",
+   "title_en": "American and British Accent",
+   "description_ar": "كورس اللهجة الأمريكية والبريطانية مستوى 4: 20 درساً بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 4,
+   "cover_emoji": "📓",
+   "lessons_count": 20,
+   "words_count": 429,
+   "audio_count": 854,
+   "mnemonic_count": 429,
+   "size_bytes": 12866564,
+   "sha256": "1c14a627ae18e8eb9d11341574bc8e380fa8ab6ba3e64f8b5a2e073a0a585723",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/accent_level4_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "translation",
+   "version": 2,
+   "course_id": "translation",
+   "title_ar": "الترجمة",
+   "title_en": "Translation",
+   "description_ar": "كورس الترجمة مستوى 4: 40 درساً في الترجمة التحريرية والفورية بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 4,
+   "cover_emoji": "📓",
+   "lessons_count": 40,
+   "words_count": 617,
+   "audio_count": 1235,
+   "mnemonic_count": 617,
+   "size_bytes": 24334369,
+   "sha256": "435512b80830b36879f0516e57fab9987847d6e4f43108f1178e33842f3d49c7",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/translation_level4_v2.zpack"
+   ]
+  },
+  {
+   "pack_id": "dialogue_religions",
+   "version": 2,
+   "course_id": "dialogue_religions",
+   "title_ar": "حوار الأديان",
+   "title_en": "Dialogue of Religions",
+   "description_ar": "كورس حوار الأديان (جديد وجارٍ): 7 حلقات منشورة حتى الآن بصور ذهنية وأصوات، يعمل دون إنترنت",
+   "level": 4,
+   "cover_emoji": "📓",
+   "lessons_count": 7,
+   "words_count": 273,
+   "audio_count": 505,
+   "mnemonic_count": 273,
+   "size_bytes": 13043906,
+   "sha256": "55dc3decc2d4781e1695d1265d48d9387cd256bb1dd04ced6b5721265f396925",
+   "download_urls": [
+    "https://github.com/engmohammeda/zimaster-packs/releases/download/packs-v8/dialogue_religions_level4_v2.zpack"
+   ]
+  }
+ ]
 }
